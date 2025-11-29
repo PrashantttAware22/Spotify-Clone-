@@ -1,0 +1,263 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0; 
+  padding: 0;
+  background-color: black;
+  color: white;
+  /* overflow: hidden; */
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.Root {
+    height: 100vh;
+    display: flex;
+    box-sizing: border-box;
+}
+
+
+/* Sidebar */
+.sidebar {
+    background-color: black;
+    width: 20rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+#nav-sidebar {
+    background-color: #121212;
+    box-sizing: border-box;
+    height: 5.5rem;
+    border-radius: 1rem;
+    margin: 5px 10px;
+    margin-top: 5px;
+}
+.navcomponent {
+    font-size: 1em;
+    margin-bottom: 0.8em;
+    margin-left: 1em;
+    font-weight: 200;
+}
+#home {
+    margin-top: 10px;
+}
+a {
+    text-decoration: none;
+    color: white;
+    margin-left: 0.8em;
+}
+
+
+
+/* Library Div */
+#library-sidebar {
+    margin-top: 0.5rem;
+    flex: 1;
+    background-color: #121212;
+    border-radius: 1rem;
+    margin: 10px;
+    margin-top: 1px;
+    /* overflow: scroll; */
+}
+#your-library {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#your-library a {
+    font-weight: 400;
+}
+#signs i {
+    opacity: 0.6;
+}
+
+    
+
+/* Image and ImageDiv */
+#imgdiv {
+    width: 1.3rem;
+    height:1.3rem;
+    overflow: hidden;
+}
+#imgdiv img {
+    height: 100%; 
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.card {
+    width: 270px;
+    margin: 15px;
+    color: white;
+    background-color: #232323;
+}
+.card-title  {
+    font-size: 15px;
+    color: white;
+}
+.card-subtitle {
+    color: white;
+    font-size: 10px;
+    margin-top: 0.5rem;
+}
+.btn {
+    border-radius: 20px;
+    background-color: white;
+    color: black;
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+
+
+
+
+/* Main content  */
+
+/* Navigation Bar  */
+.main-content {
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    margin-top: 5px;
+    padding-bottom: 3rem;
+}
+.stickynav {
+    position: fixed;
+    top: 0;                  
+    left: 20rem;
+    right: 0;
+    z-index: 1000;           
+    background-color: #121212;
+    /* padding: 1rem; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navicons {
+    padding: 1rem 0 1rem 0;
+    margin-left: 1rem;
+}
+#installbtn {
+    background-color: black;
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.navoptions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-item {
+    margin-right: 2rem;
+}
+
+@media (max-width: 1000px){
+    .hide {
+        display: none;
+    }
+}
+
+
+/* Cards in main Content */
+.cardscontainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+ #mainheading2 {
+    font-size: 1rem;
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+
+.main-cards {
+    width: 14rem;
+    /* overflow: hidden; */
+}
+.card-img-top {
+    padding: 0.8em;
+    border-radius: 1rem;
+}
+.card-title {
+    font-weight: 600;
+}
+.card-text  {
+    font-weight: 400;
+    font-size: 10px;
+}
+.card {
+    transition: transform 1s 0.2s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+/* Music player */
+/* .music-player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: black;
+    height: 3.6em;
+    width: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+}
+#PlayerAlb {
+    display: flex ;
+    align-items: center;
+    justify-content: space-between;
+}
+#PlayerAlb div img {
+    height: 3.5rem;
+}
+#PlayerAlb div p {
+    margin: 5px;
+    font-size: 0.8rem;
+}
+#heart {
+    height: 1.3rem;
+    margin-right: 10px;
+}
+#heart + img {
+    height: 1.8rem;
+} */
+
+
+/* Music player buttons */
+/* .music-player {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.playercontrols {
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.timer {
+    font-size: 8px;
+}
+.playercontainer {
+    display: flex;
+    flex-direction: column;
+}
+.controls-right-side img {
+    height: 1rem;
+}
+.smaller-controls {
+    height: 3rem;
+}  */
